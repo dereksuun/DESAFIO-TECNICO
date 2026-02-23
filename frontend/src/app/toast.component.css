@@ -1,0 +1,14 @@
+.toast {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #0e8d61;
+  background: #e8f7f1;
+  color: #0a6646;
+  font-size: 14px;
+}
+
+.toast-error {
+  border-color: #c83030;
+  background: #fceeee;
+  color: #a82020;
+}
